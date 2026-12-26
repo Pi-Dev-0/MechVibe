@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.mechvibe"
+          path="/org/gnome/shell/extensions/mechvibe/">
+    <key name="enabled" type="b">
+      <default>false</default>
+      <summary>Keypress sound enabled</summary>
+    </key>
+    <key name="profile" type="s">
+      <default>'brown'</default>
+      <summary>Switch sound profile</summary>
+    </key>
+    <key name="volume" type="d">
+      <range min="0.0" max="1.0"/>
+      <default>0.8</default>
+      <summary>Keypress sound volume</summary>
+    </key>
+    <key name="release-sound" type="b">
+      <default>true</default>
+      <summary>Play sound on key release</summary>
+    </key>
+    <key name="big-key-boost" type="b">
+      <default>true</default>
+      <summary>Deeper sound for Space, Enter, Backspace</summary>
+    </key>
+    <key name="repeat-sound" type="b">
+      <default>false</default>
+      <summary>Play sound on held-key auto-repeat</summary>
+    </key>
+  </schema>
+</schemalist>

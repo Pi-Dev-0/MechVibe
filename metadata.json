@@ -1,0 +1,8 @@
+{
+  "uuid": "mechvibe@rashid.local",
+  "name": "MechVibe",
+  "description": "Mechanical keyboard sounds with a native Quick Settings tile. Click the tile to toggle; open its menu for volume, switch profile and fine-tuning.",
+  "shell-version": ["45", "46", "47", "48", "49", "50"],
+  "version": 1,
+  "settings-schema": "org.gnome.shell.extensions.mechvibe"
+}
